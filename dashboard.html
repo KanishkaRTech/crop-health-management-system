@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Farmer Dashboard</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-success">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="dashboard.html">
+            🌱 Crop Health
+        </a>
+
+        <button id="logoutBtn"
+                class="btn btn-light rounded-pill">
+
+            Logout
+
+        </button>
+
+    </div>
+
+</nav>
+
+
+<div class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h1 id="welcomeName"
+            class="text-success">
+        </h1>
+
+        <p class="text-muted">
+            Welcome to your crop health dashboard.
+        </p>
+
+    </div>
+
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+
+            <div class="card feature-card h-100">
+
+                <div class="card-body text-center">
+
+                    <div class="feature-icon">
+                        🌱
+                    </div>
+
+                    <h4>
+                        Report Crop Problem
+                    </h4>
+
+                    <p>
+                        Enter crop symptoms and observations
+                        for analysis.
+                    </p>
+
+                    <a href="report.html"
+                       class="btn btn-success rounded-pill">
+
+                        Report Problem
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="col-md-4">
+
+            <div class="card feature-card h-100">
+
+                <div class="card-body text-center">
+
+                    <div class="feature-icon">
+                        📊
+                    </div>
+
+                    <h4>
+                        View Latest Result
+                    </h4>
+
+                    <p>
+                        View the latest crop problem analysis.
+                    </p>
+
+                    <a href="result.html"
+                       class="btn btn-success rounded-pill">
+
+                        View Result
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="col-md-4">
+
+            <div class="card feature-card h-100">
+
+                <div class="card-body text-center">
+
+                    <div class="feature-icon">
+                        📋
+                    </div>
+
+                    <h4>
+                        Report History
+                    </h4>
+
+                    <p>
+                        View your previously submitted
+                        crop reports.
+                    </p>
+
+                    <a href="history.html"
+                       class="btn btn-success rounded-pill">
+
+                        View History
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

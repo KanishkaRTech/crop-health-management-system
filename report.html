@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Report Crop Problem</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-success">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold"
+           href="dashboard.html">
+
+            🌱 Crop Health
+
+        </a>
+
+    </div>
+
+</nav>
+
+
+<div class="container py-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-lg-9">
+
+            <div class="card form-card shadow-sm">
+
+                <div class="card-body p-4">
+
+                    <h2 class="text-center text-success">
+                        Report Crop Problem
+                    </h2>
+
+                    <p class="text-center text-muted mb-4">
+                        Enter the details of the affected crop.
+                    </p>
+
+
+                    <form id="reportForm">
+
+                        <div class="row">
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="crop" class="form-label">
+                                    Crop Name
+                                </label>
+
+                                <input type="text"
+                                       class="form-control"
+                                       id="crop"
+                                       placeholder="Enter crop name"
+                                       required>
+
+                            </div>
+
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="part" class="form-label">
+                                    Affected Part
+                                </label>
+
+                                <select class="form-select"
+                                        id="part"
+                                        required>
+
+                                    <option value="">
+                                        Select affected part
+                                    </option>
+
+                                    <option value="Leaf">
+                                        Leaf
+                                    </option>
+
+                                    <option value="Stem">
+                                        Stem
+                                    </option>
+
+                                    <option value="Root">
+                                        Root
+                                    </option>
+
+                                    <option value="Fruit">
+                                        Fruit
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="col-12 mb-3">
+
+                                <label for="symptoms" class="form-label">
+                                    Symptoms
+                                </label>
+
+                                <textarea class="form-control"
+                                          id="symptoms"
+                                          rows="3"
+                                          placeholder="Describe the symptoms"
+                                          required></textarea>
+
+                            </div>
+
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="duration" class="form-label">
+                                    Duration
+                                </label>
+
+                                <input type="text"
+                                       class="form-control"
+                                       id="duration"
+                                       placeholder="Example: 5 days"
+                                       required>
+
+                            </div>
+
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="area" class="form-label">
+                                    Affected Area
+                                </label>
+
+                                <input type="text"
+                                       class="form-control"
+                                       id="area"
+                                       placeholder="Example: 30% of field"
+                                       required>
+
+                            </div>
+
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="weather" class="form-label">
+                                    Weather Condition
+                                </label>
+
+                                <select class="form-select"
+                                        id="weather"
+                                        required>
+
+                                    <option value="">
+                                        Select weather
+                                    </option>
+
+                                    <option value="Sunny">
+                                        Sunny
+                                    </option>
+
+                                    <option value="Rainy">
+                                        Rainy
+                                    </option>
+
+                                    <option value="Humid">
+                                        Humid
+                                    </option>
+
+                                    <option value="Dry">
+                                        Dry
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="spreading" class="form-label">
+                                    Is the problem spreading?
+                                </label>
+
+                                <select class="form-select"
+                                        id="spreading"
+                                        required>
+
+                                    <option value="">
+                                        Select option
+                                    </option>
+
+                                    <option value="Yes">
+                                        Yes
+                                    </option>
+
+                                    <option value="No">
+                                        No
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="soil" class="form-label">
+                                    Soil Condition
+                                </label>
+
+                                <select class="form-select"
+                                        id="soil"
+                                        required>
+
+                                    <option value="">
+                                        Select soil condition
+                                    </option>
+
+                                    <option value="Normal">
+                                        Normal
+                                    </option>
+
+                                    <option value="Dry">
+                                        Dry
+                                    </option>
+
+                                    <option value="Waterlogged">
+                                        Waterlogged
+                                    </option>
+
+                                    <option value="Sandy">
+                                        Sandy
+                                    </option>
+
+                                    <option value="Clayey">
+                                        Clayey
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="col-md-6 mb-3">
+
+                                <label for="ph" class="form-label">
+                                    pH of Irrigation Water
+                                </label>
+
+                                <input type="number"
+                                       class="form-control"
+                                       id="ph"
+                                       min="0"
+                                       max="14"
+                                       step="0.1"
+                                       placeholder="Example: 6.5"
+                                       required>
+
+                            </div>
+
+
+                            <div class="col-12 mb-3">
+
+                                <label for="cropImage" class="form-label">
+                                    Upload Affected Crop Image
+                                </label>
+
+                                <input type="file"
+                                       class="form-control"
+                                       id="cropImage"
+                                       accept="image/*">
+
+                            </div>
+
+
+                            <div class="col-12 text-center mb-3">
+
+                                <img id="imagePreview"
+                                     src=""
+                                     alt="Image Preview"
+                                     class="img-fluid rounded"
+                                     style="max-height: 250px; display: none;">
+
+                            </div>
+
+                        </div>
+
+
+                        <div id="reportMessage"
+                             class="text-danger mb-3">
+                        </div>
+
+
+                        <div class="d-grid">
+
+                            <button type="submit"
+                                    class="btn btn-success btn-lg rounded-pill">
+
+                                Analyze Crop Problem
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

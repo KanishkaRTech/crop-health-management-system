@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Farmer Login</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-success">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            🌱 Crop Health
+        </a>
+
+    </div>
+
+</nav>
+
+
+<div class="container py-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-6">
+
+            <div class="card form-card shadow-sm">
+
+                <div class="card-body p-4">
+
+                    <h2 class="text-center text-success">
+                        Farmer Login
+                    </h2>
+
+                    <p class="text-center text-muted mb-4">
+                        Login to access your dashboard.
+                    </p>
+
+
+                    <form id="loginForm">
+
+                        <div class="mb-3">
+
+                            <label for="loginId" class="form-label">
+                                Email or Mobile Number
+                            </label>
+
+                            <input type="text"
+                                   class="form-control"
+                                   id="loginId"
+                                   placeholder="Enter email or mobile number"
+                                   required>
+
+                        </div>
+
+
+                        <div class="mb-3">
+
+                            <label for="loginPassword" class="form-label">
+                                Password
+                            </label>
+
+                            <input type="password"
+                                   class="form-control"
+                                   id="loginPassword"
+                                   placeholder="Enter password"
+                                   required>
+
+                        </div>
+
+
+                        <div id="loginMessage"
+                             class="mb-3 text-danger">
+                        </div>
+
+
+                        <div class="d-grid">
+
+                            <button type="submit"
+                                    class="btn btn-success rounded-pill">
+
+                                Login
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+
+                    <p class="text-center mt-4">
+
+                        Don't have an account?
+
+                        <a href="register.html">
+                            Register here
+                        </a>
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

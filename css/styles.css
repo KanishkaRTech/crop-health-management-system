@@ -1,0 +1,210 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8f4;
+    color: #333;
+}
+
+
+/* ---------- NAVBAR ---------- */
+
+.navbar {
+    padding: 14px 0;
+}
+
+
+/* ---------- HERO ---------- */
+
+.hero-section {
+
+    min-height: 500px;
+
+    display: flex;
+
+    align-items: center;
+
+    background:
+        linear-gradient(
+            rgba(20, 90, 40, 0.75),
+            rgba(20, 90, 40, 0.75)
+        ),
+        url("https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+
+    background-position: center;
+}
+
+
+.hero-content {
+
+    color: white;
+
+    padding: 60px 20px;
+}
+
+
+.hero-content h1 {
+
+    font-size: 50px;
+
+    font-weight: bold;
+
+    margin-top: 20px;
+}
+
+
+.hero-content p {
+
+    font-size: 18px;
+
+    max-width: 650px;
+
+    margin: 20px auto 30px;
+}
+
+
+/* ---------- BADGE ---------- */
+
+.hero-badge {
+
+    display: inline-block;
+
+    background-color: #e8f5e9;
+
+    color: #2e7d32;
+
+    padding: 8px 18px;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+}
+
+
+/* ---------- TITLE ---------- */
+
+.page-title {
+
+    color: #2e7d32;
+
+    font-weight: bold;
+}
+
+
+/* ---------- CARDS ---------- */
+
+.feature-card {
+
+    border: none;
+
+    border-radius: 18px;
+
+    transition: transform 0.2s;
+}
+
+
+.feature-card:hover {
+
+    transform: translateY(-5px);
+}
+
+
+.feature-icon {
+
+    font-size: 45px;
+
+    margin-bottom: 15px;
+}
+
+
+/* ---------- FORMS ---------- */
+
+.form-card {
+
+    border: none;
+
+    border-radius: 18px;
+}
+
+
+.form-control,
+.form-select {
+
+    border-radius: 10px;
+
+    padding: 11px;
+}
+
+
+.form-control:focus,
+.form-select:focus {
+
+    border-color: #2e7d32;
+
+    box-shadow:
+        0 0 0 0.2rem
+        rgba(46, 125, 50, 0.15);
+}
+
+
+/* ---------- RESULT ---------- */
+
+#resultContent {
+
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 4px 15px
+        rgba(0, 0, 0, 0.08);
+}
+
+
+#resultContent h4 {
+
+    color: #2e7d32;
+
+    margin-bottom: 20px;
+}
+
+
+/* ---------- TABLE ---------- */
+
+.table {
+
+    background-color: white;
+}
+
+
+/* ---------- FOOTER ---------- */
+
+.footer {
+
+    background-color: #2e7d32;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 15px;
+}
+
+
+/* ---------- MOBILE ---------- */
+
+@media (max-width: 768px) {
+
+    .hero-content h1 {
+
+        font-size: 36px;
+    }
+
+    .hero-section {
+
+        min-height: 450px;
+    }
+
+}

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Agricultural Expert Support</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-success">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold"
+           href="dashboard.html">
+
+            🌱 Crop Health
+
+        </a>
+
+        <a href="dashboard.html"
+           class="btn btn-light rounded-pill">
+
+            Dashboard
+
+        </a>
+
+    </div>
+
+</nav>
+
+
+<div class="container py-5">
+
+    <div class="text-center mb-4">
+
+        <span class="hero-badge">
+            👨‍🌾 Agricultural Expert Support
+        </span>
+
+        <h1 class="text-success mt-3">
+            Get Expert Help for Your Crop
+        </h1>
+
+        <p>
+            If the system cannot confidently identify your crop problem,
+            you can request guidance from an agricultural expert.
+        </p>
+
+    </div>
+
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-8">
+
+            <div class="card form-card shadow-sm">
+
+                <div class="card-body p-4">
+
+                    <h4 class="text-success mb-4">
+                        Consultation Request
+                    </h4>
+
+
+                    <form id="expertForm">
+
+                        <div class="mb-3">
+
+                            <label for="expertName" class="form-label">
+                                Farmer Name
+                            </label>
+
+                            <input type="text"
+                                   class="form-control"
+                                   id="expertName"
+                                   placeholder="Enter your name"
+                                   required>
+
+                        </div>
+
+
+                        <div class="mb-3">
+
+                            <label for="expertCrop" class="form-label">
+                                Crop Name
+                            </label>
+
+                            <input type="text"
+                                   class="form-control"
+                                   id="expertCrop"
+                                   placeholder="Enter affected crop"
+                                   required>
+
+                        </div>
+
+
+                        <div class="mb-3">
+
+                            <label for="expertProblem" class="form-label">
+                                Problem Description
+                            </label>
+
+                            <textarea class="form-control"
+                                      id="expertProblem"
+                                      rows="4"
+                                      placeholder="Describe the symptoms or problem you observed"
+                                      required></textarea>
+
+                        </div>
+
+
+                        <div class="mb-3">
+
+                            <label for="expertArea" class="form-label">
+                                Affected Area
+                            </label>
+
+                            <input type="text"
+                                   class="form-control"
+                                   id="expertArea"
+                                   placeholder="Example: 30% of the field">
+
+                        </div>
+
+
+                        <div class="mb-3">
+
+                            <label for="contactMethod" class="form-label">
+                                Preferred Contact Method
+                            </label>
+
+                            <select class="form-select"
+                                    id="contactMethod"
+                                    required>
+
+                                <option value="">
+                                    Select contact method
+                                </option>
+
+                                <option value="Phone">
+                                    Phone Call
+                                </option>
+
+                                <option value="Message">
+                                    Message
+                                </option>
+
+                                <option value="Email">
+                                    Email
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="mb-3">
+
+                            <label for="additionalInfo" class="form-label">
+                                Additional Information
+                            </label>
+
+                            <textarea class="form-control"
+                                      id="additionalInfo"
+                                      rows="3"
+                                      placeholder="Enter any other observations about the crop, weather or soil condition"></textarea>
+
+                        </div>
+
+
+                        <div class="d-grid">
+
+                            <button type="submit"
+                                    class="btn btn-success rounded-pill">
+
+                                Submit Consultation Request
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+
+                    <div id="expertMessage"
+                         class="alert alert-success mt-4"
+                         style="display: none;">
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
